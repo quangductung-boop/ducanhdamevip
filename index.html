@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ducanh 36 | Cyber Platform</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="bg-animation">
+        <div id="stars"></div>
+        <div id="stars2"></div>
+        <div id="stars3"></div>
+    </div>
+
+    <div id="toast-container"></div>
+
+    <div id="modal-overlay" class="hidden">
+        <div class="modal-card">
+            <h2 id="modal-title">SYSTEM INFO</h2>
+            <div id="modal-content"></div>
+            <div class="modal-footer">
+                <button id="modal-btn-copy" class="cyber-btn btn-magenta hidden">COPY ID</button>
+                <button id="modal-btn-close" class="cyber-btn">ĐƯỢC RỒI</button>
+            </div>
+        </div>
+    </div>
+
+    <main class="main-wrapper">
+        <section id="auth-section" class="container">
+            <div class="logo-area">
+                <h1 class="glitch" data-text="ducanh 36">ducanh 36</h1>
+            </div>
+            
+            <div class="auth-tabs">
+                <button class="tab-link active" data-tab="login">LOGIN</button>
+                <button class="tab-link" data-tab="register">ĐĂNG KÝ</button>
+            </div>
+
+            <div id="login-form" class="tab-content active">
+                <div class="input-field">
+                    <label>USERNAME</label>
+                    <input type="text" id="l-user" placeholder="Nhập tên đăng nhập...">
+                </div>
+                <div class="input-field">
+                    <label>PASSWORD</label>
+                    <input type="password" id="l-pass" placeholder="Nhập mật khẩu...">
+                </div>
+                <button id="btn-login" class="cyber-btn">TRUY CẬP HỆ THỐNG</button>
+            </div>
+
+            <div id="register-form" class="tab-content">
+                <div class="input-field">
+                    <label>NEW USERNAME</label>
+                    <input type="text" id="r-user" placeholder="Tạo tên đăng nhập...">
+                </div>
+                <div class="input-field">
+                    <label>NEW PASSWORD</label>
+                    <input type="password" id="r-pass" placeholder="Tạo mật khẩu...">
+                </div>
+                <button id="btn-register" class="cyber-btn btn-magenta">XÁC NHẬN ĐĂNG KÝ</button>
+            </div>
+        </section>
+
+        <section id="dashboard-section" class="container hidden">
+            <header class="dash-header">
+                <h2 class="neon-text">ducanh auto demo👾</h2>
+                <button id="btn-logout" class="btn-logout">LOGOUT</button>
+            </header>
+
+            <div class="card glass">
+                <div class="input-field">
+                    <label>TÀI KHOẢN TIKTOK</label>
+                    <input type="text" id="tiktok-user" placeholder="@nhap_tai_khoan">
+                </div>
+                <div class="input-field">
+                    <label>LICENSE KEY</label>
+                    <input type="text" id="license-key" placeholder="DU-XXXX-XXXX-XXXX">
+                </div>
+                <div class="button-group">
+                    <button id="btn-start" class="cyber-btn">BẮT ĐẦU XỬ LÝ</button>
+                    <button id="btn-copy-admin" class="cyber-btn btn-magenta">COPY @ducanhnbs</button>
+                </div>
+            </div>
+
+            <div id="admin-panel" class="card glass admin-border hidden">
+                <h3 class="admin-title">ADMIN PANEL</h3>
+                <button id="btn-gen-key" class="cyber-btn btn-magenta">GENERATE KEY</button>
+                <div id="key-display-box" class="key-box hidden">
+                    <span id="generated-key"></span>
+                    <button id="btn-copy-new-key">COPY</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="auth.js"></script>
+    <script src="ui.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
